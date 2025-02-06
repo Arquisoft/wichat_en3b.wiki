@@ -1,6 +1,7 @@
-# 001 30/01/2025
+# [001] 30/01/2025
 
 Who: All members of the group. 
+Meeting registration: Javier Menéndez Osendi 
 
 Topics: 
 - For next week we plan to research information about Wikidata, LLMS, Dev-frameworks and GIT Branching strategies. 
@@ -10,6 +11,7 @@ Topics:
 # 002 06/02/2025
 
 Who: All members of the group. 
+Meeting registration: Alba González Arango
 
 Topics: Discussion about how we are going to divide the workload of the documentation and comments about last week evolution. 
 An issue is created to divide the workload. Another meeting will be held before the next class.
@@ -18,6 +20,8 @@ An issue is created to divide the workload. Another meeting will be held before 
 # [xxx] dd/mm/yyyy
 
 Who:  
+
+Meeting registration: []
 
 Topics: 
 
