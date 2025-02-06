@@ -21,7 +21,7 @@ An issue is created to divide the workload. Another meeting will be held before 
 # Template
 # [xxx] dd/mm/yyyy
 
-Who: [ ] All members
+Who: All members
 
 Meeting registration: []
 
