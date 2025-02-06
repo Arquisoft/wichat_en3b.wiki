@@ -1,4 +1,4 @@
-# 001 30/01/2025 (First Meeting on the first class) 
+# 001 30/01/2025
 
 All members of the group. 
 
