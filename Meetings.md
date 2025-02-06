@@ -1,6 +1,12 @@
 # [001] 30/01/2025
 
-Who: All members of the group. 
+Who: 
+- [ ] Víctor Llana Pérez - [uo294629@uniovi.es]
+- [ ] Lara Haya Santiago - [uo289684@uniovi.es]
+- [ ] Alba González Arango - [uo289041@uniovi.es]
+- [ ] Marco Lorenzo Martínez - [uo294324@uniovi.es]
+- [ ] Daniel Rodríguez Fernández - [uo293655@uniovi.es]
+- [ ] Javier Menéndez Osendi - [uo294866@uniovi.es]
 
 Meeting registration: Javier Menéndez Osendi 
 
@@ -11,7 +17,13 @@ Topics:
 
 # 002 06/02/2025
 
-Who: All members of the group. 
+Who: 
+- [ ] Víctor Llana Pérez - [uo294629@uniovi.es]
+- [ ] Lara Haya Santiago - [uo289684@uniovi.es]
+- [ ] Alba González Arango - [uo289041@uniovi.es]
+- [ ] Marco Lorenzo Martínez - [uo294324@uniovi.es]
+- [ ] Daniel Rodríguez Fernández - [uo293655@uniovi.es]
+- [ ] Javier Menéndez Osendi - [uo294866@uniovi.es]
 
 Meeting registration: Alba González Arango
 
@@ -21,7 +33,13 @@ An issue is created to divide the workload. Another meeting will be held before 
 # Template
 # [xxx] dd/mm/yyyy
 
-Who: All members
+Who:
+- [ ] Víctor Llana Pérez - [uo294629@uniovi.es]
+- [ ] Lara Haya Santiago - [uo289684@uniovi.es]
+- [ ] Alba González Arango - [uo289041@uniovi.es]
+- [ ] Marco Lorenzo Martínez - [uo294324@uniovi.es]
+- [ ] Daniel Rodríguez Fernández - [uo293655@uniovi.es]
+- [ ] Javier Menéndez Osendi - [uo294866@uniovi.es]
 
 Meeting registration: []
 
