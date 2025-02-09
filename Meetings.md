@@ -15,9 +15,19 @@ Topics:
 - Also to review different projects from last year for taking them as skeleton or only choose some parts useful for us.
 - Thinking about different themes for the games, different modes...
 
-# 002 06/02/2025
+# [003] 09/02/2025
 
 Who: 
+- [ ] Víctor Llana Pérez - [uo294629@uniovi.es]
+- [ ] Marco Lorenzo Martínez - [uo294324@uniovi.es]
+
+Meeting registration: Marco Lorenzo Martínez
+
+Topics: Discussion about how to approach our part of the documentation. Started working together in the documentation. Decision between using PlantUML or a graphical tool for creating the diagrams. Finally, decided to use a graphical tool since we have found it easier and more powerful after some practical tests. Introduction (3.1) and both tables (3.2 and 3.3) done. Decided to continue working on the diagrams and to improve some details of the rest of the documentation in the following days, before the next class.
+
+# [xxx] dd/mm/yyyy
+
+Who:
 - [ ] Víctor Llana Pérez - [uo294629@uniovi.es]
 - [ ] Lara Haya Santiago - [uo289684@uniovi.es]
 - [ ] Alba González Arango - [uo289041@uniovi.es]
@@ -25,10 +35,9 @@ Who:
 - [ ] Daniel Rodríguez Fernández - [uo293655@uniovi.es]
 - [ ] Javier Menéndez Osendi - [uo294866@uniovi.es]
 
-Meeting registration: Alba González Arango
+Meeting registration: []
 
-Topics: Discussion about how we are going to divide the workload of the documentation and comments about last week evolution. 
-An issue is created to divide the workload. Another meeting will be held before the next class.
+Topics: 
 
 # Template
 # [xxx] dd/mm/yyyy
