@@ -1,12 +1,12 @@
 # [001] 30/01/2025
 
 Who: 
-- [ ] Víctor Llana Pérez - [uo294629@uniovi.es]
-- [ ] Lara Haya Santiago - [uo289684@uniovi.es]
-- [ ] Alba González Arango - [uo289041@uniovi.es]
-- [ ] Marco Lorenzo Martínez - [uo294324@uniovi.es]
-- [ ] Daniel Rodríguez Fernández - [uo293655@uniovi.es]
-- [ ] Javier Menéndez Osendi - [uo294866@uniovi.es]
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
 
 Meeting registration: Javier Menéndez Osendi 
 
@@ -18,8 +18,8 @@ Topics:
 # [003] 09/02/2025
 
 Who: 
-- [ ] Víctor Llana Pérez - [uo294629@uniovi.es]
-- [ ] Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
 
 Meeting registration: Marco Lorenzo Martínez
 
@@ -28,12 +28,10 @@ Topics: Discussion about how to approach our part of the documentation. Started 
 # [004] 13/02/2025
 
 Who:
-- [X] Víctor Llana Pérez - [uo294629@uniovi.es]
-- [ ] Lara Haya Santiago - [uo289684@uniovi.es]
-- [ ] Alba González Arango - [uo289041@uniovi.es]
-- [X] Marco Lorenzo Martínez - [uo294324@uniovi.es]
-- [X] Daniel Rodríguez Fernández - [uo293655@uniovi.es]
-- [X] Javier Menéndez Osendi - [uo294866@uniovi.es]
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
 
 Meeting registration: Daniel Rodríguez Fernández
 
