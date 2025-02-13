@@ -25,7 +25,7 @@ Meeting registration: Marco Lorenzo Martínez
 
 Topics: Discussion about how to approach our part of the documentation. Started working together in the documentation. Decision between using PlantUML or a graphical tool for creating the diagrams. Finally, decided to use a graphical tool since we have found it easier and more powerful after some practical tests. Introduction (3.1) and both tables (3.2 and 3.3) done. Decided to continue working on the diagrams and to improve some details of the rest of the documentation in the following days, before the next class.
 
-# [xxx] dd/mm/yyyy
+# [004] 13/02/2025
 
 Who:
 - [ ] Víctor Llana Pérez - [uo294629@uniovi.es]
@@ -35,7 +35,7 @@ Who:
 - [ ] Daniel Rodríguez Fernández - [uo293655@uniovi.es]
 - [ ] Javier Menéndez Osendi - [uo294866@uniovi.es]
 
-Meeting registration: []
+Meeting registration: Daniel Rodríguez Fernández
 
 Topics: 
 
