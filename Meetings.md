@@ -37,6 +37,16 @@ Meeting registration: Daniel Rodríguez Fernández
 
 Topics: Documentation, LLM usage and architecture of the system. We have discussed how we will face the remaining documentation, and have agreed on needing more information in order to decide the LLM we will go for, or if we will use a combination of different LLMs. Finally, Daniel and Víctor have agreed to have a separate meeting to discuss the architectural patterns and other design decisions for the applications.
 
+# [005] 13/02/2025
+
+Who:
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
+
+Meeting registration: Alba González Arango
+
+Topics: Deployment with the help of the Professor. Creation of the VM, deployment was successful. TBD: npm start on the web module
+
 # Template
 # [xxx] dd/mm/yyyy
 
