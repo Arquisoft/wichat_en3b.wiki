@@ -35,18 +35,18 @@ Who:
 
 Meeting registration: Daniel Rodríguez Fernández
 
-Topics: Documentation, LLM usage and architecture of the system
+Topics: Documentation, LLM usage and architecture of the system. We have discussed how we will face the remaining documentation, and have agreed on needing more information in order to decide the LLM we will go for, or if we will use a combination of different LLMs. Finally, Daniel and Víctor have agreed to have a separate meeting to discuss the architectural patterns and other design decisions for the applications.
 
 # Template
 # [xxx] dd/mm/yyyy
 
 Who:
-- [ ] Víctor Llana Pérez - [uo294629@uniovi.es]
-- [ ] Lara Haya Santiago - [uo289684@uniovi.es]
-- [ ] Alba González Arango - [uo289041@uniovi.es]
-- [ ] Marco Lorenzo Martínez - [uo294324@uniovi.es]
-- [ ] Daniel Rodríguez Fernández - [uo293655@uniovi.es]
-- [ ] Javier Menéndez Osendi - [uo294866@uniovi.es]
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
 
 Meeting registration: []
 
