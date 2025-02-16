@@ -47,6 +47,16 @@ Meeting registration: Alba González Arango
 
 Topics: Deployment with the help of the Professor. Creation of the VM, deployment was successful. TBD: npm start on the web module
 
+# [006] 16/02/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
+
+Meeting registration: Víctor Llana Pérez
+
+Topics: Worked on documentation, specifically points 4 and 5. Determined architectural patterns for the application and proposed a workflow for the team (SCRUM). Point 4 is ready to go, point 5 was talked about and needs to be completed in a future date.
+
 # Template
 # [xxx] dd/mm/yyyy
 
