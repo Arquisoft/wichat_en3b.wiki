@@ -57,8 +57,18 @@ Meeting registration: Víctor Llana Pérez
 
 Topics: Worked on documentation, specifically points 4 and 5. Determined architectural patterns for the application and proposed a workflow for the team (SCRUM). Point 4 is ready to go, point 5 was talked about and needs to be completed in a future date.
 
+# [007] 17/02/2025
+
+Who:
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
+
+Meeting registration: Lara Haya Santiago
+
+Topics: Working on some errors found in the local deployment of the application, all fixed.
+
 # Template
-# [xxx] dd/mm/yyyy
+# [xxx] dd/mm/2025
 
 Who:
 + Víctor Llana Pérez - [uo294629@uniovi.es]
