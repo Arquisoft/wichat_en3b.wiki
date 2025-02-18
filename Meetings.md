@@ -15,6 +15,23 @@ Topics:
 - Also to review different projects from last year for taking them as skeleton or only choose some parts useful for us.
 - Thinking about different themes for the games, different modes...
 
+# [002] 06/02/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
+
+Meeting registration: Lara Haya Santiago
+
+Topics: 
+- We reviewed the research that each of us did for this week.
+- We discussed how would the GUI of the application be and what would be the different modes of the game.
+- We assigned the different parts of the documentation to each one of us to work on for the next week.
+
 # [003] 09/02/2025
 
 Who: 
