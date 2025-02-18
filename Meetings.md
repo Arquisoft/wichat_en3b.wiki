@@ -84,6 +84,25 @@ Meeting registration: Lara Haya Santiago
 
 Topics: Working on some errors found in the local deployment of the application, all fixed.
 
+# [008] 18/02/2025
+
+Who:
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
+
+Meeting registration: Alba González Arango
+
+Topics: The meeting was held to review and finalize the deployment documentation. Both attendees presented and discussed the necessary materials to ensure a smooth deployment process.
+
+Key points covered:
+
+* A thorough review of the deployment documentation was conducted.
+* Minor gaps and inconsistencies were identified and addressed.
+* Clarifications were made regarding specific deployment steps.
+* Final adjustments were agreed upon to ensure completeness and accuracy.
+
+The documentation is now finalized. Any additional adjustments will be made as needed during the deployment process.
+
 # Template
 # [xxx] dd/mm/2025
 
