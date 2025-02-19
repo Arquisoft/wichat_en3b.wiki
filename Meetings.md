@@ -103,6 +103,16 @@ Key points covered:
 
 The documentation is now finalized. Any additional adjustments will be made as needed during the deployment process.
 
+# [009] 16/02/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
+
+Meeting registration: Víctor Llana Pérez
+
+Topics: Worked on documentation, specifically point 5. Fixed issues about PlantUML diagrams not working properly and created an issue about standardizing the format of the project's documentation.
+
 # Template
 # [xxx] dd/mm/2025
 
