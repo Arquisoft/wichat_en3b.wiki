@@ -6,6 +6,9 @@ Further details on the deployment steps, configurations, and best practices can 
 
 [local deployment guide.pdf](https://github.com/user-attachments/files/18887935/local.deployment.guide.pdf)
 
+![docker-introduction-01](https://github.com/user-attachments/assets/1bba6971-263c-4513-993c-b567819f562b)
+
+
 
 
 
