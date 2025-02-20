@@ -1,4 +1,4 @@
-**COPY TO YOUR ISSUE DO NOT EDIT HERE**
+**COPY TO YOUR ISSUE DO NOT EDIT HERE - click on edit and copy and paste in the markdown format**
 
 # Weekly Progress Report
 
