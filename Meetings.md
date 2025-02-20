@@ -127,7 +127,7 @@ Meeting registration: Alba González Arango
 
 Topics: We worked on the following topics:
 - Created the Issue and Pull request to fix the problem with the API KEY. 
-- Reflected on the documentation and what should be improved [Check the corrections here](https://github.com/Arquisoft/wichat_en3b/issues/17#issuecomment-2671337578)
+- Reflected on the documentation and what should be improved [Check the corrections here](https://github.com/Arquisoft/wichat_en3b/issues/27)
 - Decided to work in an Agile way [Make issue]
 - Stablish the goals and divide the work for the 3rd deliverable. [See the goals here](https://github.com/Arquisoft/wichat_en3b/issues/22#issue-2865880494) 
 - Stablished a way to work on the self-reports. Each student is going to have one issue and make a comment for each deliverable.
