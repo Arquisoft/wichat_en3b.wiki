@@ -34,6 +34,9 @@
 
 
 **HOW TO USE THE TAMPLATE**
+
 Replace the text inside [ ] with the corresponding information.
+
 Add links to issues, PRs, and resources when necessary.
+
 Use this structure every week to document progress in a consistent way.
