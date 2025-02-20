@@ -113,6 +113,25 @@ Meeting registration: Víctor Llana Pérez
 
 Topics: Worked on documentation, specifically point 5. Fixed issues about PlantUML diagrams not working properly and created an issue about standardizing the format of the project's documentation.
 
+# [010] 20/02/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
+
+Meeting registration: Alba González Arango
+
+Topics: We worked on the following topics:
+- Created the Issue and Pull request to fix the problem with the API KEY. 
+- Reflected on the documentation and what should be improved [Check the corrections here](https://github.com/Arquisoft/wichat_en3b/issues/17#issuecomment-2671337578)
+- Decided to work in an Agile way [Make issue]
+- Stablish the goals and divide the work for the 3rd deliverable. [See the goals here](https://github.com/Arquisoft/wichat_en3b/issues/22#issue-2865880494) 
+- Stablished a way to work on the self-reports. Each student is going to have one issue and make a comment for each deliverable.
+
 # Template
 # [xxx] dd/mm/2025
 
