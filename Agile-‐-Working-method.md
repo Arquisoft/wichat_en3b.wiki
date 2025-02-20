@@ -4,4 +4,4 @@ Each deliverable represents a major milestone, with several weeks between them. 
 
 To visualize and manage our tasks effectively, we will use a Kanban board. This will help us track ongoing work, identify bottlenecks, and maintain a steady flow of progress throughout the project. By leveraging Agile methodologies in this way, we can ensure efficiency, adaptability, and alignment with our overall objectives.
 
-![image](https://github.com/user-attachments/assets/4b8b2860-928e-4b7d-b203-32e082c67893)
+<img width="379" alt="image" src="https://github.com/user-attachments/assets/efa0070c-e24d-4576-a07c-51eeff927826" />
