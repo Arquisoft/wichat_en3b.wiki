@@ -6,6 +6,9 @@ Further details on the deployment steps, configurations, and best practices can 
 
 [local deployment guide.pdf](https://github.com/user-attachments/files/18887935/local.deployment.guide.pdf)
 
+<span class="red-text">Prueba de color</span>
+
+
 
 
 
