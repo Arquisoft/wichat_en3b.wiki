@@ -154,7 +154,7 @@ Who:
 
 Meeting registration: Marco Lorenzo Martínez
 
-Topics: We discussed the connections with Wikidata, new services we have to create and Daniel created a table in the database so that Javier and Marco can store the cities' information in the database. We also discussed some things that can be included in the front-end of the project from other projects of previous years. With respect to Wikidata, we decided to store in the database both the URL and the alt-text of the images, so we can use different LLMs. We also found out that it could be useful to order the cities (or any other Wikidata entity in the future) by different concepts:
+Topics: We discussed the connections with Wikidata, new services we have to create and Daniel created a table in the database so that Javier and Marco can store the cities' information in the database. We also discussed some things that can be included in the front-end of the project from other projects of previous years. With respect to Wikidata, we decided to store in the database both the URL and the alt-text of the images, so we can use Empathy AI (which does not allow images) in the future of we decide so. We also found out that it could be useful to order the cities (or any other Wikidata entity in the future) by different concepts:
 * Number of references from other pages
 * Number of languages the page is written in
 * Number of visits of the page
