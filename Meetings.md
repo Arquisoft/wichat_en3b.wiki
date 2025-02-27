@@ -142,6 +142,24 @@ Meeting registration: Víctor Llana Pérez
 
 Topics: Created a branch to work on the game service, where we started working on the responsibilities of the game inside our application, but were limited by our knowledge of the codebase. We spent most of our time analysing and making sure all of our code was understood and we will continue working on the branch in the following days.
 
+# [012] 27/02/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
+
+Meeting registration: Marco Lorenzo Martínez
+
+Topics: We discussed the connections with Wikidata, new services we have to create and Daniel created a table in the database so that Javier and Marco can store the cities' information in the database. We also discussed some things that can be included in the front-end of the project from other projects of previous years. With respect to Wikidata, we decided to store in the database both the URL and the alt-text of the images, so we can use different LLMs. We also found out that it could be useful to order the cities (or any other Wikidata entity in the future) by different concepts:
+* Number of references from other pages
+* Number of languages the page is written in
+* Number of visits of the page
+
+
 # Template
 # [xxx] dd/mm/2025
 
