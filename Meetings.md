@@ -159,6 +159,15 @@ Topics: We discussed the connections with Wikidata, new services we have to crea
 * Number of languages the page is written in
 * Number of visits of the page
 
+# [013] 27/02/2025
+
+Who:
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
+
+Meeting registration: Lara Haya Santiago
+
+Topics: We started implementing the GUI, creating the navigation for the game modes using react.
 
 # Template
 # [xxx] dd/mm/2025
