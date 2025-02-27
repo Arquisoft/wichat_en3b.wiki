@@ -132,6 +132,16 @@ Topics: We worked on the following topics:
 - Stablish the goals and divide the work for the 3rd deliverable. [See the goals here](https://github.com/Arquisoft/wichat_en3b/issues/22#issue-2865880494) 
 - Stablished a way to work on the self-reports. Each student is going to have one issue and make a comment for each deliverable.
 
+# [011] 25/02/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
+
+Meeting registration: Víctor Llana Pérez
+
+Topics: Created a branch to work on the game service, where we started working on the responsibilities of the game inside our application, but were limited by our knowledge of the codebase. We spent most of our time analysing and making sure all of our code was understood and we will continue working on the branch in the following days.
+
 # Template
 # [xxx] dd/mm/2025
 
