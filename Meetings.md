@@ -169,6 +169,21 @@ Meeting registration: Lara Haya Santiago
 
 Topics: We started implementing the GUI, creating the navigation for the game modes using react.
 
+# [014] 06/03/2025
+
+Who:
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
+
+Meeting registration: Javier Menéndez Osendi
+
+Topics: We reviewed what was done during the week including the new LLM chatbot and we organize the rest to be done in order to have all for the 1º prototype. 
+
+
 # Template
 # [xxx] dd/mm/2025
 
