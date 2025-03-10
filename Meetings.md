@@ -183,6 +183,19 @@ Meeting registration: Javier Menéndez Osendi
 
 Topics: We reviewed what was done during the week including the new LLM chatbot and we organize the rest to be done in order to have all for the 1º prototype. 
 
+# [015] 10/03/2025
+
+Who:
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
+
+Meeting registration: Alba González Arango
+
+Topics: We worked on the implementation of various components and reviewed the overall structure of the component code. Additionally, we validated the necessary links and dependencies required for the project. Regarding CSS implementation, we applied styles to different components but encountered issues related to CSS inheritance, which are causing styles to be unexpectedly overridden.
+
+Pending issues:
+- Styles are being overridden unexpectedly due to inheritance problems. Need to check and resolve these conflicts.
+[Check Issue for Updates](https://github.com/Arquisoft/wichat_en3b/issues/34#issuecomment-2710527868)
 
 # Template
 # [xxx] dd/mm/2025
