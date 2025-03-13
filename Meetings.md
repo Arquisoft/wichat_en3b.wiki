@@ -207,6 +207,18 @@ Meeting registration: Marco Lorenzo Martínez
 
 Topics: How to approach the integration of our code in the application once the frontend and the game have been done. Needed modifications and improvements of our code.
 
+# [017] 13/03/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
+
+Meeting registration: Lara Haya Santiago
+
+Topics: We analysed our current progress, identifying the problems pending to fix and created an issue for each of them. We established the goals we intend to meet for the next week in order to catch up for the third deliverable.
 
 # Template
 # [xxx] dd/mm/2025
