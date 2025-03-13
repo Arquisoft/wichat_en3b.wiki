@@ -197,6 +197,17 @@ Pending issues:
 - Styles are being overridden unexpectedly due to inheritance problems. Need to check and resolve these conflicts.
 [Check Issue for Updates](https://github.com/Arquisoft/wichat_en3b/issues/34#issuecomment-2710527868)
 
+# [016] 12/03/2025
+
+Who:
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
+
+Meeting registration: Marco Lorenzo Martínez
+
+Topics: How to approach the integration of our code in the application once the frontend and the game have been done. Needed modifications and improvements of our code.
+
+
 # Template
 # [xxx] dd/mm/2025
 
