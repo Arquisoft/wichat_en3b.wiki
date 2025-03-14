@@ -220,6 +220,18 @@ Meeting registration: Lara Haya Santiago
 
 Topics: We analysed our current progress, identifying the problems pending to fix and created an issue for each of them. We established the goals we intend to meet for the next week in order to catch up for the third deliverable.
 
+# [018] 14/03/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
+
+Meeting registration: Lara Haya Santiago
+
+Topics: Fixed some errors that appeared when creating the [pull request](https://github.com/Arquisoft/wichat_en3b/pull/49) to merge the router navigation.
+
 # Template
 # [xxx] dd/mm/2025
 
@@ -234,7 +246,3 @@ Who:
 Meeting registration: []
 
 Topics: 
-
-
-
-
