@@ -232,6 +232,16 @@ Meeting registration: Lara Haya Santiago
 
 Topics: Fixed some errors that appeared when creating the [pull request](https://github.com/Arquisoft/wichat_en3b/pull/49) to merge the router navigation.
 
+# [019] 18/03/2025
+
+Who:
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
+
+Meeting registration: Lara Haya Santiago
+
+Topics: We finished changing the styles of the game and separated the mode selection into two different components to improve performance.
+
 # Template
 # [xxx] dd/mm/2025
 
