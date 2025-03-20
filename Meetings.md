@@ -242,8 +242,22 @@ Meeting registration: Lara Haya Santiago
 
 Topics: We finished changing the styles of the game and separated the mode selection into two different components to improve performance.
 
+# [020] 20/03/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
+
+Meeting registration: Alba González Arango
+
+Topics: 
+
 # Template
-# [xxx] dd/mm/2025
+# [020] 20/03/2025
 
 Who:
 + Víctor Llana Pérez - [uo294629@uniovi.es]
