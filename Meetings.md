@@ -255,9 +255,10 @@ Who:
 Meeting registration: Alba González Arango
 
 Topics: 
+We discussed our plans for next week, focusing on database optimization by identifying bottlenecks, improving queries, and implementing indexing. We also reviewed the Azure deployment to ensure stability and planned further testing. Additionally, we will refine the ranking system, incorporating historical data, and finalize the end-game screen with player statistics. The home page will also be reviewed. Our goal is to improve performance, stability, and user experience.
 
 # Template
-# [020] 20/03/2025
+# [xxx] xx/xx/2025
 
 Who:
 + Víctor Llana Pérez - [uo294629@uniovi.es]
