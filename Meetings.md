@@ -257,6 +257,21 @@ Meeting registration: Alba González Arango
 Topics: 
 We discussed our plans for next week, focusing on database optimization by identifying bottlenecks, improving queries, and implementing indexing. We also reviewed the Azure deployment to ensure stability and planned further testing. Additionally, we will refine the ranking system, incorporating historical data, and finalize the end-game screen with player statistics. The home page will also be reviewed. Our goal is to improve performance, stability, and user experience.
 
+# [021] 27/03/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
+
+Meeting registration: Daniel Rodríguez Fernández
+
+Topics: 
+We discussed the problems we faced and what accomplished during the week, and fixed in the meeting a problem with Docker. We agreed on what we need to implement for the following week: increase the code coverage; add end screens, ranking and userstatistics view in the UI, and to pass all quality requirements for SonarCloud and CI. 
+
 # Template
 # [xxx] xx/xx/2025
 
