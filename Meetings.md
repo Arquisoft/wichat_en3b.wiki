@@ -284,6 +284,21 @@ Meeting registration: Lara Haya Santiago
 
 Topics: We worked on the deployment of the application and decided to change from Azure to Oracle.
 
+# [023] 03/04/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Lara Haya Santiago - [uo289684@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
+
+Meeting registration: Javier Menendez Osendi
+
+Topics: We show our delivery 3 and stablished the goals for the last delivery.
+
+
 # Template
 # [xxx] xx/xx/2025
 
