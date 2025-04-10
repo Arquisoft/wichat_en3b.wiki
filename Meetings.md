@@ -298,6 +298,18 @@ Meeting registration: Javier Menendez Osendi
 
 Topics: We show our delivery 3 and stablished the goals for the last delivery.
 
+# [024] 10/04/2025
+
+Who:
++ Víctor Llana Pérez - [uo294629@uniovi.es]
++ Alba González Arango - [uo289041@uniovi.es]
++ Marco Lorenzo Martínez - [uo294324@uniovi.es]
++ Daniel Rodríguez Fernández - [uo293655@uniovi.es]
++ Javier Menéndez Osendi - [uo294866@uniovi.es]
+
+Meeting registration: Alba González Arango 
+
+Topics: We discussed what were our priorities for this week. Also talked about some new features and how to imiplement them regarding FrontEnd. Decided a new methodology for continour testing.
 
 # Template
 # [xxx] xx/xx/2025
