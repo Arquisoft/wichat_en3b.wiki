@@ -311,8 +311,7 @@ Meeting registration: Alba González Arango
 
 Topics: We discussed what were our priorities for this week. Also talked about some new features and how to imiplement them regarding FrontEnd. Decided a new methodology for continour testing.
 
-# Template
-# [xxx] xx/xx/2025
+# [024] 24/04/2025
 
 Who:
 + Víctor Llana Pérez - [uo294629@uniovi.es]
