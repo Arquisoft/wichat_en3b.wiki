@@ -322,6 +322,6 @@ Who:
 + Daniel Rodríguez Fernández - [uo293655@uniovi.es]
 + Javier Menéndez Osendi - [uo294866@uniovi.es]
 
-Meeting registration: []
+Meeting registration: Marco Lorenzo Martínez
 
-Topics: 
+Topics: We have spoken about solving some bugs between today and tomorrow. After that, we should have 2 days for testing and documentation, and the last 2 days to prepare the presentation and these details. Víctor, Marco and Alba will try to make the pull requests with their functionality finished today, and then we all should solve some bugs such as the Login or the Audience Lifeline. We have decided not to add a lot of code now, more than what is pending to be added to master, because it could derive in some problems that could delay us a lot and put as in a trouble for the presentation. We think that the things we wanted to add are already done, so all the improvements we would do will be left for future releases (in case we continued developing the application).
