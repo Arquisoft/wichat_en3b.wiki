@@ -309,7 +309,7 @@ Who:
 
 Meeting registration: Alba González Arango 
 
-Topics: We discussed what were our priorities for this week. Also talked about some new features and how to imiplement them regarding FrontEnd. Decided a new methodology for continour testing.
+Topics: We discussed what were our priorities for this week. Also talked about some new features and how to implement them regarding FrontEnd. Decided a new methodology for continous testing.
 
 # [025] 24/04/2025
 
